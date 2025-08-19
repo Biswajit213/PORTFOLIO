@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio Website - Showcasing skills, projects, and experience">
+    <meta name="keywords" content="portfolio, web developer, projects, resume, contact">
+    <meta name="author" content="Your Name">
+    <title>Your Name - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Portfolio</a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#resume" class="nav-link">Resume</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h3 class="hero-title">
+                        Hi, I'm <span class="highlight">Biswajit Naskar</span>
+                    </h3>
+                    <p class="hero-subtitle">Full Stack Developer & Creative Problem Solver</p>
+                    <p class="hero-description">
+                        I create beautiful, responsive websites and applications that deliver exceptional user experiences.
+                        Passionate about clean code, modern technologies, and turning ideas into reality.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                    
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="assets/biswajit -meage.jpg" alt="Biswajit Naskar - Profile Picture" class="profile-img">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-intro">
+                        <h3>Hello! I'm a passionate developer who loves creating digital experiences.</h3>
+                        <p>
+                            With a strong foundation in web development and a keen eye for design, I specialize in
+                            building modern, responsive applications that solve real-world problems. My journey in
+                            technology started with curiosity and has evolved into a career dedicated to continuous
+                            learning and innovation.
+                        </p>
+                    </div>
+
+                    <div class="about-details">
+                        <div class="detail-group">
+                            <h4><i class="fas fa-graduation-cap"></i> Education</h4>
+                            <div class="detail-item">
+                                <h5>Bachelor of Computer Application</h5>
+                                <p>Maulana Abul Kalam Azad University of Technology, West Benga • 2023-2027</p>
+                                <p>Relevant coursework: Data Structures, Algorithms, Web Development, Database Systems, MY SQL</p>
+                            </div>
+                        </div>
+
+                        <div class="detail-group">
+                            <h4><i class="fas fa-briefcase"></i> Experience</h4>
+                            <div class="detail-item">
+                                <h5>Frontend Developer Intern</h5>
+                                <p>Tech Company • Summer 2023</p>
+                                <p>Developed responsive web applications using React and modern CSS frameworks</p>
+                            </div>
+                            <div class="detail-item">
+                                <h5>Freelance Web Developer</h5>
+                                <p>Self-employed • 2024-Present</p>
+                                <p>Created custom websites for small businesses and personal projects</p>
+                            </div>
+                        </div>
+
+                        <div class="detail-group">
+                            <h4><i class="fas fa-heart"></i> Interests & Hobbies</h4>
+                            <div class="interests-grid">
+                                <span class="interest-tag">Hiking</span>
+                                <span class="interest-tag">Reading</span>
+                                <span class="interest-tag">Gaming</span>
+                                <span class="interest-tag">Cooking</span>
+                                <span class="interest-tag">Music</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-section">
+                    <h4>Technical Skills</h4>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h5>Frontend</h5>
+                            <div class="skill-items">
+                                <span class="skill-item">HTML5</span>
+                                <span class="skill-item">CSS3</span>
+                                <span class="skill-item">JavaScript</span>
+                                <span class="skill-item">React</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h5>Backend</h5>
+                            <div class="skill-items">
+                                <span class="skill-item">Node.js</span>
+                                <span class="skill-item">Python</span>
+                                <span class="skill-item">Express</span>
+                                <span class="skill-item">MongoDB</span>
+
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h5>Tools & Others</h5>
+                            <div class="skill-items">
+                                <span class="skill-item">Git</span>
+                                <span class="skill-item">Figma</span>
+                                <span class="skill-item">Photoshop</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Projects</h2>
+                <p class="section-subtitle">A showcase of my recent work</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/egram  panchayet.png" alt="E-Gram Panchayat Management System">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://e-gram-panchayets.onrender.com/" class="project-link" aria-label="View Live Demo" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Biswajit213/e-gram-panchayet" class="project-link" aria-label="View Source Code" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">E-Gram Panchayet</h3>
+                        <p class="project-description">
+                            A full-stack e-commerce application built with HTML,CSS5, and Firebase.
+                            Features include user authentication,All type of gram panchayet work .
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS 3</span>
+                            <span class="tech-tag">firebase</span>
+                            <span class="tech-tag">Stripe API</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/gas.png" alt="E-Gram Panchayat Management System">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://gas-agency-grfl.onrender.com/" class="project-link" aria-label="View Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Biswajit213/gas-agency" class="project-link" aria-label="View Source Code" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Gas Agency Management System</h3>
+                        <p class="project-description">
+                            A collaborative task management application with real-time updates. Built with HTML,CSS and Firebase.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">WebSocket</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/weather image.png" alt="Weather Dashboard - Live Weather App Screenshot">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://weather-apps-gvib.onrender.com/" class="project-link" aria-label="View Live Demo" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Biswajit213/weather-dashboard" class="project-link" aria-label="View Source Code" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Weather Dashboard</h3>
+                        <p class="project-description">
+                            A responsive weather application that provides current conditions and forecasts.
+                            Features location-based weather, interactive maps, and detailed weather analytics.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Tommrow API</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS3</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's work together on your next project</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>biswajitnas195@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+91 9330315983</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Kolkata, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Response Time</h4>
+                            <p>Within 24 hours</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" required>
+                        <span class="error-message" id="subject-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                        <span class="error-message" id="message-error"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i> Sending...
+                        </span>
+                    </button>
+                    <div class="form-status" id="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Resume</h2>
+                <p class="section-subtitle">Download my complete resume</p>
+            </div>
+            <div class="resume-content">
+                <div class="resume-preview">
+                    <div class="resume-card">
+                        <div class="resume-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <div class="resume-info">
+                            <h3>My Resume</h3>
+                            <p>Complete overview of my experience, skills, and education</p>
+                            <div class="resume-details">
+                                <span><i class="fas fa-calendar"></i> Updated: January 2024</span>
+                                <span><i class="fas fa-file-alt"></i> PDF Format</span>
+                                <span><i class="fas fa-download"></i> 2.3 MB</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="resume-actions">
+                        <a href="assets/resume.pdf" class="btn btn-primary" download="Biswajit_Naskar_Resume.pdf">
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                        <a href="assets/resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                            <i class="fas fa-eye"></i> View Online
+                        </a>
+                    </div>
+                </div>
+
+                <div class="resume-highlights">
+                    <h4>Resume Highlights</h4>
+                    <div class="highlights-grid">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h5>1+ Years Experience</h5>
+                                <p>Full-stack web development</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h5>10 Projects</h5>
+                                <p>Completed successfully</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h5>Computer Degree</h5>
+                                <p>Bachelor's in Computer Apllication</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h5>Certifications</h5>
+                                <p>TCS, Google Cloud, ORACLE</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Your Name</h3>
+                    <p>Full Stack Developer passionate about creating amazing digital experiences.</p>
+                    <div class="footer-social">
+                        <a href="https://github.com/Biswajit213" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/biswajit-naskar-57aa55333/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://www.facebook.com/biswajit.naskar.568089/" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="www.biswajitnas195@gmail.com" class="social-link" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#">Web Development</a></li>
+                            <li><a href="#">UI/UX Design</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

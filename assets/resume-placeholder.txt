@@ -1,0 +1,31 @@
+RESUME PLACEHOLDER
+
+This is a placeholder file for the resume. 
+
+To complete your portfolio:
+1. Create a professional PDF resume
+2. Name it "resume.pdf" 
+3. Place it in the "assets" folder
+4. The download links in the portfolio will automatically work
+
+The resume should include:
+- Contact information
+- Professional summary
+- Work experience
+- Education
+- Skills
+- Projects
+- Certifications (if any)
+
+You can create your resume using:
+- Microsoft Word or Google Docs (export as PDF)
+- Online resume builders like Canva, Resume.io, or Zety
+- LaTeX for a more professional look
+- Adobe InDesign for custom designs
+
+Make sure the PDF is:
+- Professional looking
+- Easy to read
+- ATS-friendly (if applying for jobs)
+- Under 5MB in size
+- Named exactly "resume.pdf"
